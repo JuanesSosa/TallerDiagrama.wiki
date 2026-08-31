@@ -6,6 +6,7 @@ Todos los sensores tienen un identificador único y pueden transmitir un flujo d
 Sabiendo que hay dos tipos de sensores que son:
 
 Sensor visual o cámara.
+
 Sensor de proximidad.
 
 El sensor visual tiene una resolución en megapíxeles y transmite una imagen representada mediante valores de píxeles en blanco y negro.
