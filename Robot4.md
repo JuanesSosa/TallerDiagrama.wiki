@@ -67,7 +67,7 @@ Por eso, desde `Robot` hacia `Equipo` la multiplicidad es `0..1`.
 
 ### Escenario — Equipo
 
-El escenario puede informar los equipos que están presentes en él.
+El escenario puede informar los equipos que están con el o presentes en el por así decirlo.
 
 <img width="690" height="755" alt="Captura4" src="https://github.com/user-attachments/assets/35f49617-5540-45f5-89c2-f23e88e4a7e2" />
 
