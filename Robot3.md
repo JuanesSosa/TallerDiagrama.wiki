@@ -4,7 +4,6 @@
 En este tercer paso se incorporan los sensores que forman parte de los robots.
 Todos los sensores tienen un identificador único y pueden transmitir un flujo de información.
 Sabiendo que hay dos tipos de sensores que son:
-
 Sensor visual o cámara.
 Sensor de proximidad.
 
