@@ -1,10 +1,45 @@
-Descripción
+# Robot — Paso 1
 
-En este primer paso se modela un robot básico. El robot puede estar encendido o apagado, conoce su posición actual mediante coordenadas cartesianas bidimensionales y tiene una orientación.
+## Descripción
 
-El robot solamente puede orientarse hacia cuatro direcciones: Norte, Sur, Este u Oeste.
-
+Aqui como tal se modela un robot básico. El robot puede estar encendido o apagado, conoce su posición actual mediante coordenadas cartesianas bidimensionales y tiene una orientación.
+Y solo puede orientarse hacia cuatro direcciones: Norte, Sur, Este u Oeste.
 También puede girar 90° en sentido horario o antihorario y avanzar una distancia determinada en la dirección hacia la cual está orientado.
+
+## Clases
+
+### Robot
+
+Representa al robot y contiene su estado, posición y orientación.
+
+**Atributos:**
+
+* `encendido`: indica si el robot está encendido o apagado.
+* `x`: coordenada horizontal.
+* `y`: coordenada vertical.
+* `orientacion`: dirección actual del robot.
+
+**Métodos:**
+
+* `estaEncendido()`
+* `encender()`
+* `apagar()`
+* `getX()`
+* `getY()`
+* `getOrientacion()`
+* `girarHorario()`
+* `girarAntihorario()`
+* `avanzar(distancia)`
+
+### Orientacion
+
+Es una enumeración que representa las cuatro posibles orientaciones del robot:
+
+* Norte
+* Sur
+* Este
+* Oeste
+
 
 
 
