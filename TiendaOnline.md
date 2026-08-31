@@ -5,7 +5,6 @@
 El modelo representa una tienda online en la que los clientes pueden realizar pedidos de productos y efectuar pagos mediante diferentes métodos.
 
 También se modelan los diferentes tipos de usuarios del sistema: clientes y administradores.
-<img width="777" height="735" alt="Captura" src="https://github.com/user-attachments/assets/f69dde0a-e620-435c-a3cc-e9d3d66847d3" />
 
 ## Relaciones principales
 
@@ -18,3 +17,5 @@ También se modelan los diferentes tipos de usuarios del sistema: clientes y adm
 * El producto no depende del pedido y continúa existiendo aunque este sea eliminado.
 * Los pagos se especializan en tarjeta de crédito, transferencia bancaria y PayPal.
 * Cliente y Administrador heredan de Usuario.
+
+<img width="777" height="735" alt="Captura" src="https://github.com/user-attachments/assets/f69dde0a-e620-435c-a3cc-e9d3d66847d3" />
